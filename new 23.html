@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Little Angels Secondary School</title>
+  <style>
+    :root{
+      --bg:#f0f4f8; --card:#ffffff; --accent:#0066cc; --muted:#555;
+    }
+
+    *{box-sizing:border-box;scroll-behavior:smooth;}
+    body{
+      margin:0;
+      font-family:"Segoe UI", Roboto, Arial, sans-serif;
+      background:var(--bg);
+      color:#111;
+      line-height:1.5;
+    }
+    .container{max-width:1000px;margin:2rem auto;padding:1rem;}
+    header{
+      display:flex;justify-content:space-between;align-items:center;
+      padding:0.5rem 0;position:sticky;top:0;background:var(--bg);z-index:1000;
+    }
+    nav a{
+      margin-left:1rem;text-decoration:none;color:var(--muted);font-weight:600;
+    }
+    nav a.active{color:var(--accent)}
+    .hero{
+      background:var(--card);padding:1.6rem;border-radius:12px;
+      box-shadow:0 8px 24px rgba(12,14,20,0.06);margin-bottom:1.5rem;
+    }
+    .hero h1{margin:0 0 .5rem 0;font-size:1.8rem}
+    .muted{color:var(--muted)}
+    .buttons{margin-top:1rem}
+    .btn{
+      display:inline-block;background:var(--accent);color:#fff;border:0;
+      padding:.6rem 0.9rem;border-radius:8px;cursor:pointer;font-weight:600;
+      text-decoration:none;
+    }
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:1rem}
+    .card{
+      background:var(--card);padding:1rem;border-radius:10px;
+      box-shadow:0 6px 18px rgba(15,23,42,0.04);margin-bottom:1rem;
+    }
+    form{display:flex;flex-direction:column;gap:.8rem}
+    input,textarea{
+      padding:.6rem;border:1px solid #ccc;border-radius:6px;font-size:1rem;
+    }
+    button.btn{align-self:flex-start}
+    footer{margin-top:2rem;text-align:center;color:var(--muted);font-size:.9rem;padding-bottom:2rem}
+
+    /* Gallery */
+    .gallery-grid{
+      display:grid;
+      grid-template-columns:repeat(auto-fill, minmax(250px, 1fr));
+      gap:1rem;margin-top:1rem;
+    }
+    .gallery-grid img{
+      width:100%;border-radius:10px;box-shadow:0 4px 12px rgba(0,0,0,0.1);
+      object-fit:cover;
+    }
+
+    /* News */
+    .news-list{list-style:none;padding:0}
+    .news-list li{
+      margin-bottom:1rem;padding:.8rem;background:var(--card);
+      border-left:5px solid var(--accent);border-radius:6px;
+      box-shadow:0 3px 10px rgba(0,0,0,0.05);
+    }
+    .news-list h3{margin:.2rem 0}
+    .news-date{font-size:.85rem;color:var(--muted)}
+
+    /* Responsive */
+    @media (max-width:900px){
+      .grid{grid-template-columns:repeat(2,1fr)}
+    }
+    @media (max-width:600px){
+      header{flex-direction:column;align-items:flex-start}
+      .grid{grid-template-columns:1fr}
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <!-- Header -->
+    <header>
+      <div><strong>Little Angels Secondary School</strong></div>
+      <nav>
+        <a href="#home" class="active">Home</a>
+        <a href="#about">About Us</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#news">News</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <!-- Home Section -->
+    <section id="home" class="hero">
+      <h1>Welcome to Little Angels Secondary School</h1>
+      <p class="muted">Empowering learners with knowledge, discipline, and skills for a brighter future.</p>
+      <div class="buttons"><a href="#about" class="btn">Discover More</a></div>
+    </section>
+
+    <section class="grid">
+      <article class="card">
+        <h3>Academic Excellence</h3>
+        <p>We provide quality education that nurtures students to reach their full potential.</p>
+      </article>
+      <article class="card">
+        <h3>Discipline & Integrity</h3>
+        <p>We instill values of responsibility, honesty, and respect in all our learners.</p>
+      </article>
+      <article class="card">
+        <h3>Sports & Culture</h3>
+        <p>Our school supports talent development through co-curricular activities.</p>
+      </article>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="hero">
+      <h1>About Our School</h1>
+      <p class="muted">Shaping tomorrow’s leaders through holistic education.</p>
+    </section>
+
+    <section class="card">
+      <h2>Our Mission</h2>
+      <p>To provide high-quality education that promotes academic success, discipline, and creativity while preparing students to excel in a global society.</p>
+    </section>
+
+    <section class="card">
+      <h2>Our Vision</h2>
+      <p>To be a leading secondary school recognized for academic excellence, moral uprightness, and talent development.</p>
+    </section>
+
+    <section class="card">
+      <h2>Core Values</h2>
+      <ul>
+        <li>Discipline</li>
+        <li>Integrity</li>
+        <li>Teamwork</li>
+        <li>Excellence</li>
+        <li>Respect</li>
+      </ul>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="hero">
+      <h1>Our Gallery</h1>
+      <p class="muted">A glimpse into the life of Little Angels Secondary School.</p>
+    </section>
+
+    <section class="gallery-grid">
+      <img src="images/school1.jpg" alt="Students in class">
+      <img src="images/school2.jpg" alt="Sports activities">
+      <img src="images/school3.jpg" alt="School assembly">
+      <img src="images/school4.jpg" alt="Science lab">
+      <img src="images/school5.jpg" alt="Cultural event">
+      <img src="images/school6.jpg" alt="Graduation ceremony">
+    </section>
+
+    <!-- News Section -->
+    <section id="news" class="hero">
+      <h1>News & Announcements</h1>
+      <p class="muted">Stay updated with the latest school events and notices.</p>
+    </section>
+
+    <section>
+      <ul class="news-list">
+        <li>
+          <span class="news-date">Sept 10, 2025</span>
+          <h3>Mock Exams Begin</h3>
+          <p>Senior Four and Six mock examinations will start on Monday. Students are advised to check the timetable on the notice board.</p>
+        </li>
+        <li>
+          <span class="news-date">Aug 25, 2025</span>
+          <h3>Parents’ Meeting</h3>
+          <p>We thank all parents who attended the annual general meeting. Minutes will be shared via email.</p>
+        </li>
+        <li>
+          <span class="news-date">July 15, 2025</span>
+          <h3>New Computer Lab Opened</h3>
+          <p>We officially launched our state-of-the-art computer lab to enhance digital literacy among students.</p>
+        </li>
+      </ul>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="hero">
+      <h1>Contact Us</h1>
+      <p class="muted">We’d love to hear from you. Get in touch today!</p>
+    </section>
+
+    <section class="card">
+      <h2>School Address</h2>
+      <p>Little Angels Secondary School<br>
+      P.O. Box 12345<br>
+      Kampala, Uganda</p>
+
+      <h2>Phone</h2>
+      <p>+256 700 123456</p>
+
+      <h2>Email</h2>
+      <p>info@littleangels.ac.ug</p>
+    </section>
+
+    <section class="card">
+      <h2>Send us a Message</h2>
+      <form action="#" method="post" aria-label="Contact form">
+        <label for="name">Name</label>
+        <input id="name" name="name" type="text" required>
+
+        <label for="email">Email</label>
+        <input id="email" name="email" type="email" required>
+
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="5" required></textarea>
+
+        <button type="submit" class="btn">Send</button>
+      </form>
+    </section>
+
+    <!-- Footer -->
+    <footer>&copy; 2025 Little Angels Secondary School | All Rights Reserved</footer>
+  </div>
+</body>
+</html>
